@@ -1,0 +1,32 @@
+{
+  "amplitude": [
+    {
+      "registry_name": "com.amplitude/mcp-server",
+      "reverse_domain_confidence": 1.0
+    }
+  ],
+  "atlassian": [
+    {
+      "registry_name": "com.atlassian/atlassian-mcp-server",
+      "reverse_domain_confidence": 1.0
+    }
+  ],
+  "auth0": [
+    {
+      "registry_name": "com.auth0/mcp",
+      "reverse_domain_confidence": 1.0
+    }
+  ],
+  "notion": [
+    {
+      "registry_name": "com.notion/mcp",
+      "reverse_domain_confidence": 1.0
+    }
+  ],
+  "vercel": [
+    {
+      "registry_name": "com.vercel/vercel-mcp",
+      "reverse_domain_confidence": 1.0
+    }
+  ]
+}

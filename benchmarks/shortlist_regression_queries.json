@@ -1,0 +1,204 @@
+[
+  {
+    "id": "notion_brand",
+    "category": "branded_easy",
+    "query": "notion mcp",
+    "expected_keywords": ["notion"],
+    "preferred_candidate_refs": ["com.notion/mcp"],
+    "notes": "Easy branded anchor; should prefer the canonical Notion MCP."
+  },
+  {
+    "id": "supabase_brand",
+    "category": "branded_easy",
+    "query": "supabase mcp",
+    "expected_keywords": ["supabase"],
+    "preferred_candidate_refs": ["com.supabase/mcp"],
+    "notes": "Easy branded anchor; should prefer the canonical Supabase MCP."
+  },
+  {
+    "id": "stripe_brand",
+    "category": "branded_easy",
+    "query": "stripe mcp",
+    "expected_keywords": ["stripe"],
+    "preferred_candidate_refs": ["com.stripe/mcp"],
+    "notes": "Easy branded anchor; should prefer the canonical Stripe MCP."
+  },
+  {
+    "id": "github_brand",
+    "category": "branded_easy",
+    "query": "github mcp",
+    "expected_keywords": ["github"],
+    "notes": "Should surface GitHub-focused MCPs."
+  },
+  {
+    "id": "slack_brand",
+    "category": "branded_easy",
+    "query": "slack mcp",
+    "expected_keywords": ["slack"],
+    "notes": "Should surface Slack-related MCPs."
+  },
+  {
+    "id": "postgres_brand",
+    "category": "branded_easy",
+    "query": "postgres mcp",
+    "expected_keywords": ["postgres", "postgresql"],
+    "notes": "Should surface PostgreSQL MCPs."
+  },
+  {
+    "id": "supabase_verbose",
+    "category": "branded_verbose",
+    "query": "supabase mcp for reading and writing data",
+    "expected_keywords": ["supabase"],
+    "preferred_candidate_refs": ["com.supabase/mcp"],
+    "notes": "Tests branded query normalization on a realistic verbose prompt."
+  },
+  {
+    "id": "notion_verbose",
+    "category": "branded_verbose",
+    "query": "notion mcp for notes and databases",
+    "expected_keywords": ["notion", "database"],
+    "preferred_candidate_refs": ["com.notion/mcp"],
+    "notes": "Tests branded query normalization on a realistic verbose prompt."
+  },
+  {
+    "id": "stripe_verbose",
+    "category": "branded_verbose",
+    "query": "stripe mcp for payments api",
+    "expected_keywords": ["stripe", "payments"],
+    "preferred_candidate_refs": ["com.stripe/mcp"],
+    "notes": "Tests branded query normalization on a realistic verbose prompt."
+  },
+  {
+    "id": "github_verbose",
+    "category": "branded_verbose",
+    "query": "github mcp for repos and issues",
+    "expected_keywords": ["github", "issues", "repos"],
+    "notes": "Tests branded query normalization on a realistic verbose prompt."
+  },
+  {
+    "id": "browser_automation",
+    "category": "category",
+    "query": "browser automation mcp",
+    "expected_keywords": ["browser", "automation"],
+    "notes": "Generic capability query; should surface browser-control tools."
+  },
+  {
+    "id": "web_scraping",
+    "category": "category",
+    "query": "web scraping mcp",
+    "expected_keywords": ["scraping", "browser", "crawl", "web"],
+    "notes": "Generic capability query; should avoid unrelated dev tools."
+  },
+  {
+    "id": "email_category",
+    "category": "category",
+    "query": "email mcp",
+    "expected_keywords": ["email", "mail"],
+    "notes": "Generic communication capability query."
+  },
+  {
+    "id": "calendar_category",
+    "category": "category",
+    "query": "calendar mcp",
+    "expected_keywords": ["calendar", "schedule", "scheduling"],
+    "notes": "Generic productivity capability query."
+  },
+  {
+    "id": "analytics_category",
+    "category": "category",
+    "query": "analytics mcp",
+    "expected_keywords": ["analytics", "events", "tracking", "metrics"],
+    "notes": "Generic observability/data query."
+  },
+  {
+    "id": "stock_market",
+    "category": "category",
+    "query": "stock market mcp",
+    "expected_keywords": ["stock", "market", "finance", "trading"],
+    "notes": "Hard generic finance case."
+  },
+  {
+    "id": "us_stock_market",
+    "category": "category_verbose",
+    "query": "mcp for us stock market data",
+    "expected_keywords": ["stock", "market", "finance", "trading"],
+    "notes": "Verbose generic finance query with region modifier."
+  },
+  {
+    "id": "browser_actions",
+    "category": "category_verbose",
+    "query": "mcp for automating browser actions",
+    "expected_keywords": ["browser", "automation"],
+    "notes": "Verbose browser-automation phrasing."
+  },
+  {
+    "id": "files_verbose",
+    "category": "category_verbose",
+    "query": "mcp for reading and writing files",
+    "expected_keywords": ["filesystem", "files", "file system"],
+    "notes": "Verbose filesystem phrasing."
+  },
+  {
+    "id": "american_stock_market",
+    "category": "descriptor_heavy",
+    "query": "american stock market mcp",
+    "expected_keywords": ["stock", "market", "finance", "trading"],
+    "notes": "Descriptor-heavy modifier case that previously derailed into bad anchors."
+  },
+  {
+    "id": "free_browser",
+    "category": "descriptor_heavy",
+    "query": "free browser mcp",
+    "expected_keywords": ["browser"],
+    "notes": "Tests descriptor handling without hardcoded normalization."
+  },
+  {
+    "id": "local_postgres",
+    "category": "descriptor_heavy",
+    "query": "local postgres mcp",
+    "expected_keywords": ["postgres", "postgresql"],
+    "notes": "Tests descriptor handling on a common database query."
+  },
+  {
+    "id": "financial_data_news",
+    "category": "ambiguous",
+    "query": "mcp for financial data and news",
+    "expected_keywords": ["finance", "financial", "market", "news"],
+    "notes": "Multi-intent finance query."
+  },
+  {
+    "id": "automation_workflows",
+    "category": "ambiguous",
+    "query": "mcp for automation and workflows",
+    "expected_keywords": ["automation", "workflow"],
+    "notes": "Broad multi-intent operational query."
+  },
+  {
+    "id": "weather_edge",
+    "category": "edge",
+    "query": "weather mcp",
+    "expected_keywords": ["weather", "forecast"],
+    "notes": "Simple edge case with likely strong ecosystem coverage."
+  },
+  {
+    "id": "sports_data_edge",
+    "category": "edge",
+    "query": "sports data mcp",
+    "expected_keywords": ["sports", "data", "scores"],
+    "notes": "Edge case with potentially broad/noisy matches."
+  },
+  {
+    "id": "no_setup_required",
+    "category": "installability",
+    "query": "mcp with no setup required",
+    "expected_keywords": ["remote", "ready", "browser", "filesystem"],
+    "notes": "Tests whether easy-install options show up in the shortlist."
+  },
+  {
+    "id": "random_nonsense",
+    "category": "sanity",
+    "query": "random nonsense mcp",
+    "expected_keywords": [],
+    "notes": "Sanity check; should not look artificially high-confidence."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "filesystem",
+    "query": "filesystem mcp",
+    "expected_keywords": ["filesystem", "file system"],
+    "prefer_registry_backed": true,
+    "notes": "Should surface canonical filesystem MCPs quickly."
+  },
+  {
+    "id": "notion",
+    "query": "notion mcp",
+    "expected_keywords": ["notion"],
+    "prefer_registry_backed": true,
+    "notes": "Should find Notion-related MCPs quickly."
+  },
+  {
+    "id": "postgres",
+    "query": "postgres database mcp",
+    "expected_keywords": ["postgres", "postgresql", "server-postgres"],
+    "prefer_registry_backed": true,
+    "notes": "Good stress case for canonical/reference retrieval."
+  }
+]

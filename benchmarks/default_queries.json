@@ -1,0 +1,90 @@
+[
+  {
+    "id": "filesystem",
+    "query": "filesystem mcp",
+    "expected_keywords": ["filesystem", "file system"],
+    "prefer_registry_backed": true,
+    "notes": "Should surface canonical filesystem MCPs quickly."
+  },
+  {
+    "id": "github_prs",
+    "query": "github pull requests mcp",
+    "expected_keywords": ["github", "pull request", "issues"],
+    "prefer_registry_backed": true,
+    "notes": "Should retrieve GitHub workflow MCPs rather than generic dev tools."
+  },
+  {
+    "id": "postgres",
+    "query": "postgres database mcp",
+    "expected_keywords": ["postgres", "postgresql", "server-postgres"],
+    "prefer_registry_backed": true,
+    "notes": "Good stress case for canonical/reference retrieval."
+  },
+  {
+    "id": "notion",
+    "query": "notion mcp",
+    "expected_keywords": ["notion"],
+    "prefer_registry_backed": true,
+    "preferred_registry_names": ["com.notion/mcp"],
+    "notes": "Should find Notion-related MCPs quickly."
+  },
+  {
+    "id": "vercel",
+    "query": "vercel mcp",
+    "expected_keywords": ["vercel"],
+    "prefer_registry_backed": true,
+    "preferred_registry_names": ["com.vercel/vercel-mcp"],
+    "notes": "Should find Vercel-related MCPs if they exist in the ecosystem."
+  },
+  {
+    "id": "auth0",
+    "query": "auth0 mcp",
+    "expected_keywords": ["auth0"],
+    "prefer_registry_backed": true,
+    "preferred_registry_names": ["com.auth0/mcp"],
+    "notes": "Should prefer the vendor-owned Auth0 MCP when present."
+  },
+  {
+    "id": "atlassian",
+    "query": "atlassian mcp",
+    "expected_keywords": ["atlassian", "jira", "confluence"],
+    "prefer_registry_backed": true,
+    "preferred_registry_names": ["com.atlassian/atlassian-mcp-server"],
+    "notes": "Should prefer the official Atlassian-branded MCP for product-oriented queries."
+  },
+  {
+    "id": "sentry",
+    "query": "sentry mcp",
+    "expected_keywords": ["sentry"],
+    "prefer_registry_backed": true,
+    "notes": "Should find error-monitoring MCPs rather than unrelated observability servers."
+  },
+  {
+    "id": "slack",
+    "query": "slack search mcp",
+    "expected_keywords": ["slack"],
+    "prefer_registry_backed": false,
+    "notes": "Good general vendor-tool retrieval case."
+  },
+  {
+    "id": "calendar",
+    "query": "google calendar scheduling mcp",
+    "expected_keywords": ["calendar", "google", "scheduling"],
+    "prefer_registry_backed": false,
+    "notes": "Checks productivity-tool retrieval."
+  },
+  {
+    "id": "stripe",
+    "query": "stripe payments mcp",
+    "expected_keywords": ["stripe", "payments"],
+    "prefer_registry_backed": false,
+    "notes": "Should surface payments-oriented MCPs."
+  },
+  {
+    "id": "stock_market",
+    "query": "stock market data mcp",
+    "expected_keywords": ["stock", "market", "finance", "trading"],
+    "prefer_registry_backed": false,
+    "notes": "Good test for finance-vs-noise retrieval."
+  }
+]

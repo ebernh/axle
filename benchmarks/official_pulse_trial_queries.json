@@ -1,0 +1,21 @@
+[
+  {
+    "id": "supabase",
+    "category": "branded",
+    "query": "supabase mcp",
+    "expected_keywords": ["supabase"],
+    "preferred_candidate_refs": ["com.supabase/mcp"]
+  },
+  {
+    "id": "browser-automation",
+    "category": "category",
+    "query": "browser automation mcp",
+    "expected_keywords": ["browser", "automation", "chrome"]
+  },
+  {
+    "id": "stock-market",
+    "category": "category",
+    "query": "stock market mcp",
+    "expected_keywords": ["stock", "market", "finance"]
+  }
+]

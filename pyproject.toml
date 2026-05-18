@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-memory-mcp"
+version = "0.1.0"
+description = "A tiny local MCP server for tool discovery and tool memory."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "OpenAI Codex" }
+]
+dependencies = []
+
+[project.scripts]
+tool-memory-mcp = "tool_memory_mcp.server:main"
+tool-memory-ask = "tool_memory_mcp.ask:main"
+tool-memory-eval = "tool_memory_mcp.evaluate:main"
+tool-memory-benchmark = "tool_memory_mcp.benchmark:main"
+tool-memory-shortlist-benchmark = "tool_memory_mcp.shortlist_benchmark:main"
+tool-memory-official-pulse-trial = "tool_memory_mcp.official_pulse_shortlist_trial:main"
+tool-memory-product-catalog = "tool_memory_mcp.product_catalog:main"
+tool-memory-sync = "tool_memory_mcp.sync_registry:main"
+tool-memory-source-diagnostics = "tool_memory_mcp.source_diagnostics:main"
+tool-memory-supabase-smoke = "tool_memory_mcp.supabase_smoke:main"
+tool-memory-supabase-catalog-sync = "tool_memory_mcp.supabase_catalog_sync:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+tool_memory_mcp = ["*.json"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
